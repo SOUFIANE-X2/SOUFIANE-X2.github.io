@@ -12,7 +12,7 @@ My personal portfolio: a dark editorial-tech site with a warm orange accent, bui
 - **Light & dark theme** — toggle in the header, remembered in `localStorage`, default dark. Both themes pass WCAG contrast checks.
 - **Loading screen** — a brief branded intro with my social icons and a progress bar, then a smooth fade into the site. Click, scroll or press any key to skip.
 - **Motion with restraint** — scroll reveals, a marquee, card tilt and a custom cursor on desktop. Everything stops for `prefers-reduced-motion`.
-- **Skills tabs** — four groups (Front-end, Back-end, Database, Tools) with keyboard support and local Devicon icons, so no CDN is needed.
+- **Skills tabs** — ten groups with keyboard support and local Devicon icons (with two-letter badges where no icon exists), so no CDN is needed.
 - **Project cards** — the whole card is a link to the project's GitHub repository. A separate **Live demo** pill opens the deployed site.
 - **Live GitHub count** — the repository card reads the public repo count from the GitHub API, with a static fallback when offline.
 - **CV** — every CV button opens `assets/cv/Soufiane-CV.pdf` in a new tab (served as `application/pdf`).

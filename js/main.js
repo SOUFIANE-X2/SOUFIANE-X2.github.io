@@ -168,6 +168,9 @@
     var tabs = [];
 
     function iconFor(item) {
+      if (!item.icon) {
+        return '<span class="fb">' + esc((item.name || "??").slice(0, 2).toUpperCase()) + '</span>';
+      }
       return '<img src="' + esc(item.icon) + '" alt="" loading="lazy" data-name="' + esc(item.name) + '">';
     }
 
@@ -181,7 +184,7 @@
         '</div>' +
         '<div class="skill-grid">' +
           group.items.map(function (item) {
-            return '<div class="skill">' + iconFor(item) + '<span>' + esc(item.name) + '</span></div>';
+            return '<div class="skill' + (item.name.length > 34 ? ' skill--wide' : '') + '">' + iconFor(item) + '<span>' + esc(item.name) + '</span></div>';
           }).join("") +
         '</div>';
 

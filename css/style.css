@@ -533,9 +533,11 @@ html[data-theme="light"] .hero-glow{opacity:.8}
 .skill{
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
   padding:18px 8px;border:1px solid var(--line);border-radius:14px;
-  font-size:.76rem;color:var(--muted);text-align:center;
+  font-size:.76rem;color:var(--muted);text-align:center;overflow-wrap:anywhere;
   transition:transform .25s,border-color .25s,background .25s,color .25s;
 }
+.skill--wide{grid-column:span 2}
+@media (max-width:420px){.skill--wide{grid-column:auto}}
 .skill img,.skill .fb{width:32px;height:32px;object-fit:contain}
 .skill .fb{display:grid;place-items:center;border-radius:9px;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:.72rem}
 .skill:hover{transform:translateY(-4px);border-color:var(--accent);background:var(--accent-soft);color:var(--text)}
