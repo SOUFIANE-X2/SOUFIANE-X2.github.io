@@ -246,7 +246,7 @@
     var GITHUB = "https://github.com/SOUFIANE-X2";
 
     function artwork(project) {
-      if (project.visual === "bakery") {
+      if (project.visual === "bakery" || project.visual === "browser") {
         var url = (project.live || project.repo || "").replace(/^https?:\/\//, "").replace(/\/$/, "");
         return '<div class="browser">' +
           '<div class="browser-bar"><i></i><i></i><i></i><span>' + esc(url) + '</span></div>' +
@@ -294,7 +294,7 @@
       '<a class="project__overlay" href="' + GITHUB + '" target="_blank" rel="noopener" aria-label="Browse all of Soufiane\'s repositories on GitHub"></a>' +
       '<div class="project__visual"><div class="gh-lines"></div><div class="gh-art">' +
         '<svg class="ico"><use href="#gh"/></svg>' +
-        '<p><b data-repo-count>02</b>public repositories</p>' +
+        '<p><b data-repo-count>04</b>public repositories</p>' +
       '</div></div>' +
       '<div class="project__body">' +
         '<div class="project__top"><span class="cat">Open source</span><span class="year">GitHub</span></div>' +
@@ -308,7 +308,7 @@
       '</div>' +
     '</article>';
 
-    /* live repo count (falls back to the static "02") */
+    /* live repo count (falls back to the static "04") */
     fetch("https://api.github.com/users/SOUFIANE-X2")
       .then(function (response) { return response.ok ? response.json() : null; })
       .then(function (data) {
