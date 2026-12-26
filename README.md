@@ -30,7 +30,7 @@ portfolio/
 │   ├── projects.js            # project list (edit this to add one)
 │   └── skills.js              # skill groups + icons (edit this to add one)
 ├── assets/
-│   ├── images/                # project screenshots (bakery.jpg, gestcom.png, gestion-stagiaire.png)
+│   ├── images/                # project screenshots (bakery.jpg, gestcom.png)
 │   ├── icons/
 │   │   ├── favicon.svg
 │   │   └── devicon/           # local skill icons (Devicon)
@@ -99,7 +99,6 @@ Then open `http://localhost:8000` in your browser. (This local address only work
 - **Bakery Website** — multi-page bakery site (HTML, CSS, JavaScript): https://github.com/SOUFIANE-X2/project-bakery · [live](https://soufiane-x2.github.io/project-bakery/)
 - **This Portfolio** — this site: https://github.com/SOUFIANE-X2/SOUFIANE-X2.github.io · [live](https://soufiane-x2.github.io/)
 - **GestCom** — local-first dashboard for clients, products and orders (HTML, CSS, JavaScript): https://github.com/SOUFIANE-X2/gestion-entreprise · [live](https://soufiane-x2.github.io/gestion-entreprise/)
-- **INARAIN — Gestion des stagiaires** — training centre management app (PHP 8, MySQL, MVC): https://github.com/SOUFIANE-X2/gestion-stagiaire
 
 ## Contact
 

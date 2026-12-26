@@ -46,15 +46,5 @@ const projects = [
     live: "https://soufiane-x2.github.io/gestion-entreprise/",
     img: "assets/images/gestcom.png",
     visual: "browser"
-  },
-  {
-    title: "INARAIN — Gestion des stagiaires",
-    cat: "Web · PHP / MySQL",
-    year: "2026",
-    desc: "A French administration app for a training centre: trainees, tracks, groups, absences, grades and printable reports, built with PHP 8 and MySQL in an MVC architecture with CSRF protection.",
-    tags: ["PHP 8", "MySQL", "MVC", "PDO"],
-    repo: "https://github.com/SOUFIANE-X2/gestion-stagiaire",
-    img: "assets/images/gestion-stagiaire.png",
-    visual: "browser"
   }
 ];
